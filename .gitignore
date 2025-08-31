@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+env/
+pip-log.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Secrets & Configs
+*.env
+secrets.py
+agent-credentials.json
+config.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ollama / LLM-related
+ollama/*
+ollama_models/
+*.bin
+*.llm
+
+# Logs & Dumps
+*.log
+*.bak
+*.tmp
+logs/
