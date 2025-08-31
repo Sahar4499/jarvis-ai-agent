@@ -3,8 +3,8 @@
 import requests
 
 # החלף בפרטים האמיתיים שלך!
-TELEGRAM_TOKEN = "7304342037:AAFlqIYohoEqPckudQe9z0_FKe06MnSthKg"
-CHAT_ID = "629207728"
+TELEGRAM_BOT_TOKEN = "1234567890:ABCDEFyourtokenhere"
+bot = telegram.Bot(token=TELEGRAM_BOT_TOKEN)
 
 def send_telegram_message(text: str) -> str:
     try:
